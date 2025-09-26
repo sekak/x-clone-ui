@@ -1,7 +1,7 @@
 "use client";
 import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
 import { useEffect, useRef, useState } from "react";
-import InterActionBtns from "./InterActionBtns";
+import BtnsPost from "./BtnPost";
 import { Button } from "./ui/button";
 import { Edit, X } from "lucide-react";
 import Modal from "./Modal";
@@ -99,7 +99,7 @@ export default function PublishPost() {
           )}
 
           {/* Action Buttons */}
-          <InterActionBtns
+          <BtnsPost
             text={text}
             imageFile={imageFile}
             setImageFile={setImageFile}

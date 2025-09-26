@@ -1,38 +1,25 @@
 "use client";
-import { cn } from "@/lib/utils";
 import React, { useState } from "react";
+import NavigationMenu from "./ui/navigation-menu";
 
 function Navbar() {
   const [navItem, setNavItem] = useState<"following" | "foryou">("foryou");
   const item = [
     {
-      title: "For you",
+      label: "For you",
       active: navItem === "foryou",
-      onClick: () => setNavItem("foryou"),
+      href: "/",
     },
     {
-      title: "Following",
+      label: "Following",
       active: navItem === "following",
-      onClick: () => setNavItem("following"),
+      href: "/following",
     },
   ];
 
   return (
-      <nav className="sticky top-0 bg-black/20 backdrop-blur-[10px] border-b border-muted">
-        <div className="flex">
-          {item.map((it, i) => (
-            <span
-              onClick={it.onClick}
-            key={i}
-            className={cn(
-              "w-1/2 flex items-center justify-center p-4 font-bold border-b-3 border-transparent cursor-pointer",
-              it.active ? "text-white border-blue-500" : "text-muted-foreground"
-            )}
-          >
-            {it.title}
-          </span>
-        ))}
-      </div>
+    <nav className="sticky top-0 bg-black/20 backdrop-blur-[10px] border-b border-muted">
+      <NavigationMenu items={item}/>
     </nav>
   );
 }

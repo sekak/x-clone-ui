@@ -37,7 +37,7 @@ export default function RootLayout({
           enableSystem
         >
           <div className="flex md:max-w-4xl lg:max-w-5xl xl:max-w-7xl mx-auto">
-            <section className="relative">
+            <section className="relative flex-1">
               <LeftSidebar />
             </section>
             <main className="flex-2">

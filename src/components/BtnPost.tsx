@@ -12,7 +12,7 @@ const itemsBtn = [
   { name: "schedule", icon: Calendar },
 ];
 
-function InterActionBtns({ text, handleSubmit, setImageFile }: InterActionType) {
+function BtnsPost({ text, handleSubmit, setImageFile }: InterActionType) {
 
   const handleClick = (btn: { name: string }) => {
     if (btn.name === "image") {
@@ -38,7 +38,7 @@ function InterActionBtns({ text, handleSubmit, setImageFile }: InterActionType) 
   };
 
   return (
-    <div className="flex justify-between items-center border-t border-muted pt-2">
+    <div className="flex justify-between items-center pt-2">
       <div className="flex gap-2 text-muted-foreground">
         {itemsBtn.map((item) => (
           <Button
@@ -66,4 +66,4 @@ function InterActionBtns({ text, handleSubmit, setImageFile }: InterActionType) 
   );
 }
 
-export default InterActionBtns;
+export default BtnsPost;

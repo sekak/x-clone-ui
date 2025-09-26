@@ -8,7 +8,7 @@ import { Button } from "./ui/button"
 
 function LeftSidebar() {
     return (
-        <div className="sticky top-0 flex flex-col h-screen xl:w-[250px] pr-3 border-r border-muted">
+        <div className="sticky top-0 flex flex-col h-screen pr-4 border-r border-muted">
             <Link href='' className="flex items-center mt-2 mb-4 gap-4 p-4">
                 <Verified size={24} />
                 <span className="text-lg hidden xl:block">Med</span>
